@@ -350,3 +350,28 @@ p, li, dd { text-wrap: pretty; }
 @media (max-width: 560px) {
   .logo img, .header-inner .logo img { width: 132px; }
 }
+
+/* Pages intérieures */
+.crumbs { padding-block: 1.25rem; font-size: .9rem; color: var(--muted); }
+.page-top { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 4rem; align-items: center; padding: 1rem 0 clamp(3rem, 6vw, 5rem); }
+.page-top h1 { font-size: clamp(2.2rem, 4.4vw, 3.4rem); }
+#deroulement h1, #contact h1 { font-size: clamp(2.2rem, 4vw, 3rem); }
+.domain.svc { display: block; }
+.prose > * { max-width: 760px; }
+.prose h2 { font-size: 1.75rem; margin-top: 2.25rem; }
+.prose h2:first-child { margin-top: 0; }
+.prose p { color: var(--muted); }
+.others { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: .75rem; }
+.others a { display: flex; align-items: center; min-height: 56px; padding: .6rem 1.1rem; border: 1px solid var(--steel-2); border-left: 4px solid var(--orange); border-radius: 4px; color: var(--ink); font-weight: 600; text-decoration: none; }
+.others a:hover { background: var(--steel); }
+.more { display: inline-flex; align-items: center; min-height: 44px; margin-top: .75rem; font-weight: 600; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.cta p { max-width: 40rem; }
+.cta .actions, .cta-clair .actions { margin-bottom: 0; }
+.cta .btn-ghost { color: var(--white); border-color: var(--white); }
+.cta .btn-ghost:hover { background: var(--white); color: var(--ink); }
+.menu a[aria-current="page"], .sub-toggle.current { color: var(--orange-ink); }
+.foot-nav { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; margin-bottom: 1rem; }
+.foot-nav a { display: inline-flex; align-items: center; min-height: 36px; color: var(--ink); text-decoration: none; }
+.foot-nav a:hover { color: var(--orange-ink); text-decoration: underline; }
+@media (max-width: 960px) { .page-top { grid-template-columns: minmax(0, 1fr); gap: 2rem; } }
