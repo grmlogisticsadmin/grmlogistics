@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261226b">
+  <link rel="stylesheet" href="assets/style.css?v=20261226c">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -68,14 +68,24 @@
       <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
         <span></span><span></span><span></span>
       </button>
-      <nav id="menu" class="menu">
-        <a href="#prestations">Domaines</a>
-        <a href="#informatique">Informatique</a>
-        <a href="#deroulement">Comment ça se passe</a>
-        <a href="#entreprise">GRM Logistics</a>
-        <a href="#faq">FAQ</a>
+      <nav id="menu" class="menu" aria-label="Menu principal">
+        <a href="#">Accueil</a>
+        <div class="has-sub">
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-controls="sous-menu">Nos services<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button>
+          <ul id="sous-menu" class="sub">
+            <li><a href="#installation">Installation et rénovation électrique</a></li>
+            <li><a href="#depannage">Dépannage électrique</a></li>
+            <li><a href="#eclairage">Éclairage</a></li>
+            <li><a href="#domotique">Domotique et automatisme</a></li>
+            <li><a href="#securite">Sécurité et sûreté</a></li>
+            <li><a href="#informatique">Informatique, réseaux et télécoms</a></li>
+          </ul>
+        </div>
+        <a href="#deroulement">Notre méthode</a>
+        <a href="#entreprise">À propos</a>
         <a href="#contact">Contact</a>
         <a class="tel" href="tel:+33783946579">07 83 94 65 79</a>
+        <a class="btn menu-cta" href="#contact-form">Devis gratuit</a>
       </nav>
     </div>
   </header>
@@ -112,7 +122,7 @@
 
     <section id="prestations" class="block">
       <div class="wrap">
-        <h2>Nos domaines d'activité</h2>
+        <h2>Nos services</h2>
         <p class="intro">Six domaines, une seule équipe pour l'électricité, la sécurité et l'informatique de vos locaux.</p>
         <div class="domains">
           <article id="installation" class="domain">
@@ -211,7 +221,7 @@
 
     <section id="deroulement" class="block">
       <div class="wrap">
-        <h2>Comment ça se passe</h2>
+        <h2>Notre méthode</h2>
         <ol class="steps">
           <li><h3>Vous nous contactez</h3><p>Par téléphone ou avec le formulaire. Dites-nous le type de local, l'adresse et ce qui ne va pas ou ce que vous voulez faire.</p></li>
           <li><h3>Nous chiffrons</h3><p>Visite sur place si nécessaire, puis devis détaillé et gratuit sous 72 heures.</p></li>
@@ -331,10 +341,10 @@
   <footer class="foot">
     <div class="wrap foot-in">
       <p>GRM Logistics, SAS, SIRET 850 114 927 00013, 6 rue du Pont du Cottage, 95400 Arnouville</p>
-      <p><a href="mentions-legales.html">Mentions légales</a></p>
+      <p><a href="#faq">Questions fréquentes</a> · <a href="mentions-legales.html">Mentions légales</a></p>
     </div>
   </footer>
 
-  <script src="assets/main.js?v=20261224a"></script>
+  <script src="assets/main.js?v=20261226c"></script>
 </body>
 </html>

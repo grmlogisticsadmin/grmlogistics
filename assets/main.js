@@ -25,6 +25,23 @@ if (toggle && nav) {
   );
 }
 
+// Sous-menu « Nos services »
+const subToggle = document.querySelector('.sub-toggle');
+if (subToggle) {
+  const holder = subToggle.parentElement;
+  const setSub = (open) => subToggle.setAttribute('aria-expanded', String(open));
+  subToggle.addEventListener('click', () => setSub(subToggle.getAttribute('aria-expanded') !== 'true'));
+  document.addEventListener('click', (e) => { if (!holder.contains(e.target)) setSub(false); });
+  holder.addEventListener('focusout', (e) => { if (e.relatedTarget && !holder.contains(e.relatedTarget)) setSub(false); });
+  holder.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setSub(false)));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && subToggle.getAttribute('aria-expanded') === 'true') {
+      setSub(false);
+      if (holder.contains(document.activeElement) && subToggle.offsetParent) subToggle.focus();
+    }
+  });
+}
+
 // Année du pied de page
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
