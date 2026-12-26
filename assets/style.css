@@ -117,6 +117,14 @@ p, li, dd { text-wrap: pretty; }
 .slide-pause svg { display: block; width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .slides:not(.paused) .i-play, .slides.paused .i-pause { display: none; }
 @media (prefers-reduced-motion: reduce) { .slide, .slide.on { transition: none; } }
+@media (min-width: 561px) and (max-width: 1100px) { .slide-nav button { font-size: .78rem; } }
+/* Grand écran : l'image suit la hauteur du texte, du badge jusqu'à la ligne « Réponse… » */
+@media (min-width: 961px) {
+  .hero { min-height: 0; padding-inline: max(1.25rem, (100% - var(--wrap)) / 2); }
+  .hero-text { padding-left: 0; }
+  .slides { min-height: 0; margin-block: 4rem; border-radius: 14px; }
+  .slide-text { left: 1.75rem; right: 1.75rem; bottom: 120px; }
+}
 @media (max-width: 560px) {
   .slides { min-height: 480px; }
   .slide-text { left: 1.25rem; right: 1.25rem; bottom: 92px; font-size: 1rem; }
