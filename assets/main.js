@@ -1,3 +1,6 @@
+// Ancien lien direct vers le contact, quand il était sur l'accueil
+if (location.pathname === '/' && location.hash === '#contact') location.replace('/contact');
+
 // Adresse propre : grmlogistics.fr/ au lieu de grmlogistics.fr/index.html
 if (location.pathname.endsWith('/index.html')) {
   history.replaceState(null, '', location.pathname.slice(0, -'index.html'.length) + location.search + location.hash);
