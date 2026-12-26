@@ -56,6 +56,47 @@ if (subToggle) {
   });
 }
 
+// Défilé des services sur l'accueil
+const slides = document.querySelector('.slides');
+if (slides) {
+  const items = [...slides.querySelectorAll('.slide')];
+  const tabs = [...slides.querySelectorAll('.slide-nav button')];
+  const pause = slides.querySelector('.slide-pause');
+  let index = 0;
+  let timer;
+  let hold = false; // souris ou clavier sur le défilé
+  let paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const show = (n) => {
+    index = (n + items.length) % items.length;
+    items.forEach((el, i) => { el.classList.toggle('on', i === index); el.inert = i !== index; });
+    tabs.forEach((el, i) => (i === index ? el.setAttribute('aria-current', 'true') : el.removeAttribute('aria-current')));
+  };
+  const plan = () => {
+    clearInterval(timer);
+    if (!paused && !hold) timer = setInterval(() => show(index + 1), 4500);
+  };
+  const setPaused = (value) => {
+    paused = value;
+    slides.classList.toggle('paused', paused);
+    pause.setAttribute('aria-label', paused ? 'Reprendre le défilement' : 'Mettre le défilement en pause');
+    plan();
+  };
+  tabs.forEach((el, i) => el.addEventListener('click', () => { show(i); setPaused(true); }));
+  pause.addEventListener('click', () => setPaused(!paused));
+  slides.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') { hold = true; plan(); } });
+  slides.addEventListener('pointerleave', () => { hold = false; plan(); });
+  slides.addEventListener('focusin', (e) => { if (e.target.matches(':focus-visible')) { hold = true; plan(); } });
+  slides.addEventListener('focusout', () => { hold = false; plan(); });
+  // Glisser du doigt sur téléphone
+  let startX = null;
+  slides.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; }, { passive: true });
+  slides.addEventListener('touchend', (e) => {
+    const dx = e.changedTouches[0].clientX - startX;
+    if (Math.abs(dx) > 50) { show(index + (dx < 0 ? 1 : -1)); plan(); }
+  });
+  setPaused(paused);
+}
+
 // Année du pied de page
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();

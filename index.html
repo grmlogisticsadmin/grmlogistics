@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261227a">
+  <link rel="stylesheet" href="assets/style.css?v=20261227c">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -104,20 +104,40 @@
         <p class="promise">Réponse à votre demande de devis sous 72 heures, du lundi au vendredi.</p>
       </div>
 
-      <div class="hero-panel">
-        <div class="panel" role="navigation" aria-label="Nos domaines d'activité">
-          <div class="panel-row">
-            <a class="breaker main" href="/installation-electrique"><span class="lever"></span><span class="test"></span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="8.6" cy="12" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.4" cy="12" r="1.3" fill="currentColor" stroke="none"/><path d="M12 3v2.5"/></svg><span class="tag">Installation</span></a>
-            <a class="breaker" href="/depannage-electrique"><span class="lever"></span><span class="test"></span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L4 17l3 3 5.5-5.5a4 4 0 0 0 5.2-5.2l-2.5 2.5-2.5-.5-.5-2.5z"/></svg><span class="tag">Dépannage</span></a>
-            <a class="breaker" href="/eclairage"><span class="lever"></span><span class="test"></span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></svg><span class="tag">Éclairage</span></a>
-          </div>
-          <div class="panel-row">
-            <a class="breaker main" href="/domotique"><span class="lever"></span><span class="test"></span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/><path d="M8.5 15.5a5 5 0 0 1 7 0M10.5 17.6a2 2 0 0 1 3 0"/></svg><span class="tag">Domotique</span></a>
-            <a class="breaker" href="/alarme-videosurveillance"><span class="lever"></span><span class="test"></span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg><span class="tag">Sécurité</span></a>
-            <a class="breaker" href="/informatique-reseaux"><span class="lever"></span><span class="test"></span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg><span class="tag">Informatique</span></a>
-          </div>
+      <div class="slides" role="region" aria-roledescription="carrousel" aria-label="Nos six services">
+        <a class="slide on" href="/installation-electrique">
+          <img src="assets/photos/installation.jpg?v=20261224a" alt="" width="1000" height="750" fetchpriority="high">
+          <span class="slide-text"><strong>Installation et rénovation électrique</strong><span>Du tableau jusqu'à la dernière prise, dans le neuf et l'ancien.</span><span class="slide-more">En savoir plus</span></span>
+        </a>
+        <a class="slide" href="/depannage-electrique" inert>
+          <img src="assets/photos/depannage.jpg?v=20261224a" alt="" width="1000" height="750" fetchpriority="low">
+          <span class="slide-text"><strong>Dépannage électrique</strong><span>Nous cherchons l'origine de la panne et nous réparons.</span><span class="slide-more">En savoir plus</span></span>
+        </a>
+        <a class="slide" href="/eclairage" inert>
+          <img src="assets/photos/eclairage.jpg?v=20261224a" alt="" width="1000" height="750" fetchpriority="low">
+          <span class="slide-text"><strong>Éclairage</strong><span>À l'intérieur comme à l'extérieur, adapté à chaque pièce.</span><span class="slide-more">En savoir plus</span></span>
+        </a>
+        <a class="slide" href="/domotique" inert>
+          <img src="assets/photos/domotique.jpg?v=20261224a" alt="" width="1000" height="750" fetchpriority="low">
+          <span class="slide-text"><strong>Domotique et automatisme</strong><span>Commandez l'éclairage et les équipements à distance.</span><span class="slide-more">En savoir plus</span></span>
+        </a>
+        <a class="slide" href="/alarme-videosurveillance" inert>
+          <img src="assets/photos/securite.jpg?v=20261224a" alt="" width="1000" height="750" fetchpriority="low">
+          <span class="slide-text"><strong>Sécurité et sûreté</strong><span>Alarmes, caméras, contrôle d'accès et détecteurs de fumée.</span><span class="slide-more">En savoir plus</span></span>
+        </a>
+        <a class="slide" href="/informatique-reseaux" inert>
+          <img src="assets/photos/informatique.jpg?v=20261224a" alt="" width="1000" height="750" fetchpriority="low">
+          <span class="slide-text"><strong>Informatique, réseaux et télécoms</strong><span>Parc, serveurs, réseau et logiciels de votre entreprise.</span><span class="slide-more">En savoir plus</span></span>
+        </a>
+        <button type="button" class="slide-pause" aria-label="Mettre le défilement en pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M8 5v14M16 5v14"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+        <div class="slide-nav">
+          <button type="button" aria-current="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="8.6" cy="12" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.4" cy="12" r="1.3" fill="currentColor" stroke="none"/><path d="M12 3v2.5"/></svg><span>Installation</span></button>
+          <button type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.2 5.2L4 17l3 3 5.5-5.5a4 4 0 0 0 5.2-5.2l-2.5 2.5-2.5-.5-.5-2.5z"/></svg><span>Dépannage</span></button>
+          <button type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></svg><span>Éclairage</span></button>
+          <button type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/><path d="M8.5 15.5a5 5 0 0 1 7 0M10.5 17.6a2 2 0 0 1 3 0"/></svg><span>Domotique</span></button>
+          <button type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg><span>Sécurité</span></button>
+          <button type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg><span>Informatique</span></button>
         </div>
-        <p class="panel-note">Nos 6 domaines d'activité&nbsp;: cliquez pour en savoir plus.</p>
       </div>
     </section>
 
@@ -257,6 +277,6 @@
     </div>
   </footer>
 
-  <script src="assets/main.js?v=20261227a"></script>
+  <script src="assets/main.js?v=20261227c"></script>
 </body>
 </html>
