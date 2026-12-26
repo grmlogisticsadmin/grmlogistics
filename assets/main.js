@@ -65,7 +65,7 @@ if (slides) {
   let index = 0;
   let timer;
   let hold = false; // souris ou clavier sur le défilé
-  let paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let paused = false;
   const show = (n) => {
     index = (n + items.length) % items.length;
     items.forEach((el, i) => { el.classList.toggle('on', i === index); el.inert = i !== index; });
@@ -81,7 +81,7 @@ if (slides) {
     pause.setAttribute('aria-label', paused ? 'Reprendre le défilement' : 'Mettre le défilement en pause');
     plan();
   };
-  tabs.forEach((el, i) => el.addEventListener('click', () => { show(i); setPaused(true); }));
+  tabs.forEach((el, i) => el.addEventListener('click', () => { show(i); plan(); }));
   pause.addEventListener('click', () => setPaused(!paused));
   slides.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') { hold = true; plan(); } });
   slides.addEventListener('pointerleave', () => { hold = false; plan(); });
