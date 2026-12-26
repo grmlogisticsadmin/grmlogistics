@@ -1,3 +1,17 @@
+// Adresse propre : grmlogistics.fr/ au lieu de grmlogistics.fr/index.html
+if (location.pathname.endsWith('/index.html')) {
+  history.replaceState(null, '', location.pathname.slice(0, -'index.html'.length) + location.search + location.hash);
+}
+// Logo et « Accueil » : retour en haut sans recharger la page
+document.querySelectorAll('a[href="/"]').forEach((a) =>
+  a.addEventListener('click', (e) => {
+    if (location.pathname !== '/' || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    if (location.hash || location.search) history.pushState(null, '', '/');
+    window.scrollTo({ top: 0 });
+  })
+);
+
 // Menu mobile
 const toggle = document.querySelector('.burger');
 const nav = document.getElementById('menu');
