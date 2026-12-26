@@ -114,6 +114,8 @@ p, li, dd { text-wrap: pretty; }
 .slide-nav button:focus-visible, .slide-pause:focus-visible { outline: 3px solid var(--white); outline-offset: -3px; }
 .slide-nav .ico { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .slide-pause { position: absolute; z-index: 2; top: 1rem; right: 1rem; width: 44px; height: 44px; padding: 10px; border: 0; border-radius: 50%; background: rgb(12 24 46 / .7); color: var(--white); cursor: pointer; }
+/* Bouton pause : invisible, il n'apparaît qu'en navigant au clavier */
+.slide-pause:not(:focus-visible) { opacity: 0; pointer-events: none; }
 .slide-pause svg { display: block; width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .slides:not(.paused) .i-play, .slides.paused .i-pause { display: none; }
 @media (prefers-reduced-motion: reduce) { .slide, .slide.on { transition: none; } }
