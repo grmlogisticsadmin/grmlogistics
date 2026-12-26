@@ -69,7 +69,6 @@ p, li, dd { text-wrap: pretty; }
   padding: 4rem 3rem 4rem max(1.25rem, calc((100vw - var(--wrap)) / 2));
 }
 .hero h1 { font-size: clamp(2.5rem, 5vw, 4rem); max-width: 14ch; }
-.h1-metier { display: block; margin-bottom: .6rem; font-size: clamp(1.25rem, 2vw, 1.6rem); line-height: 1.2; color: var(--orange-ink); }
 .nw { white-space: nowrap; }
 .badge { display: inline-flex; align-items: center; gap: .5rem; margin: 0 0 1.25rem; padding: .35rem .85rem .35rem .65rem; border: 1px solid var(--steel-2); border-radius: 999px; font-weight: 600; font-size: .95rem; color: var(--ink); background: var(--white); }
 .badge svg { width: 18px; height: 18px; fill: none; stroke: var(--orange-ink); stroke-width: 1.8; }
@@ -331,6 +330,3 @@ p, li, dd { text-wrap: pretty; }
 @media (max-width: 560px) {
   .logo img, .header-inner .logo img { width: 132px; }
 }
-/* Logo de Noël (temporaire) */
-.logo img.logo-noel, .header-inner .logo img.logo-noel { width: 220px; max-width: 55vw; }
-@media (max-width: 560px) { .logo img.logo-noel, .header-inner .logo img.logo-noel { width: 170px; } }
